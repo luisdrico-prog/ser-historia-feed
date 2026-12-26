@@ -1,0 +1,10 @@
+# SER Historia · Archivo completo
+
+Feed RSS personal (no oficial) con los programas completos de **SER Historia** (Cadena SER, Nacho Ares), desde el nº 1 (2009).
+
+- Índice sacado de las fichas de programa de [nachoares.com](https://nachoares.com/ser_historia/).
+- Los audios no están aquí: cada episodio apunta a su audio en iVoox.
+
+URL para suscribirse en una app de podcasts o RSS:
+
+https://raw.githubusercontent.com/luisdrico-prog/ser-historia-feed/main/ser_historia_completo.xml
