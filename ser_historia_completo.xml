@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>SER Historia · Archivo completo</title>
     <link>https://nachoares.com/ser_historia/</link>
+    <atom:link href="https://luisdrico-prog.github.io/ser-historia-feed/ser_historia_completo.xml" rel="self" type="application/rss+xml"/>
     <language>es</language>
     <description>Todos los programas completos de SER Historia (Cadena SER), con Nacho Ares, desde 2009. Feed personal no oficial: índice de nachoares.com; los audios se reproducen desde iVoox.</description>
     <itunes:author>Nacho Ares · Cadena SER</itunes:author>
@@ -10,6 +11,7 @@
     <image><url>https://nachoares.com/wp-content/uploads/2018/08/logo_nacho_ares.png</url><title>SER Historia · Archivo completo</title><link>https://nachoares.com/ser_historia/</link></image>
     <itunes:category text="History"/>
     <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
     <lastBuildDate>Sat, 26 Dec 2026 23:46:32 +0000</lastBuildDate>
     <item>
       <title>SER Historia 942 · Desde Jaén</title>

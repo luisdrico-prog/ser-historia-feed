@@ -7,4 +7,6 @@ Feed RSS personal (no oficial) con los programas completos de **SER Historia** (
 
 URL para suscribirse en una app de podcasts o RSS:
 
-https://raw.githubusercontent.com/luisdrico-prog/ser-historia-feed/main/ser_historia_completo.xml
+https://luisdrico-prog.github.io/ser-historia-feed/ser_historia_completo.xml
+
+(También funciona la copia en bruto: https://raw.githubusercontent.com/luisdrico-prog/ser-historia-feed/main/ser_historia_completo.xml)
