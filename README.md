@@ -10,3 +10,11 @@ URL para suscribirse en una app de podcasts o RSS:
 https://luisdrico-prog.github.io/ser-historia-feed/ser_historia_completo.xml
 
 (También funciona la copia en bruto: https://raw.githubusercontent.com/luisdrico-prog/ser-historia-feed/main/ser_historia_completo.xml)
+
+## La Voz de César Vidal · Despegamos, Editorial y Así fue España
+
+Solo esas tres secciones del feed de iVoox de La Voz de César Vidal:
+
+https://luisdrico-prog.github.io/ser-historia-feed/cesar_vidal_secciones.xml
+
+Es una copia fija: no se actualiza sola.
