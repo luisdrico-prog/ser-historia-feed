@@ -27,3 +27,9 @@ GitHub Actions (`.github/workflows/actualizar.yml`) se ejecuta cada 6 horas:
 - `actualizar_cesar_vidal.py` vuelve a generar el feed de César Vidal con Despegamos, Editorial y Así fue España.
 
 Se puede lanzar a mano desde la pestaña Actions → «Actualizar feeds» → «Run workflow».
+
+## Juan Antonio Cebrián · Pasajes de la Historia y Pasajes del Terror
+
+https://luisdrico-prog.github.io/ser-historia-feed/cebrian_pasajes.xml
+
+Sacado del canal de iVoox «JUAN ANTONIO CEBRIÁN». Los Pasajes del Terror incluyen los casos de «Psicokillers».
