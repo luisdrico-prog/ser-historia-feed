@@ -1,0 +1,38 @@
+name: Actualizar feeds
+
+on:
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar-feeds
+  cancel-in-progress: false
+
+jobs:
+  feeds:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests beautifulsoup4
+      - name: SER Historia
+        run: python3 actualizar_ser_historia.py
+        continue-on-error: true
+      - name: César Vidal
+        run: python3 actualizar_cesar_vidal.py
+        continue-on-error: true
+      - name: Guardar cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add ser_historia_completo.xml cesar_vidal_secciones.xml
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -m "Actualiza feeds ($(date -u +%F))"
+          git push

@@ -17,4 +17,13 @@ Solo esas tres secciones del feed de iVoox de La Voz de César Vidal:
 
 https://luisdrico-prog.github.io/ser-historia-feed/cesar_vidal_secciones.xml
 
-Es una copia fija: no se actualiza sola.
+Se actualiza solo cada 6 horas (ver abajo).
+
+## Actualización automática
+
+GitHub Actions (`.github/workflows/actualizar.yml`) se ejecuta cada 6 horas:
+
+- `actualizar_ser_historia.py` añade los programas nuevos de SER Historia que aparecen en nachoares.com.
+- `actualizar_cesar_vidal.py` vuelve a generar el feed de César Vidal con Despegamos, Editorial y Así fue España.
+
+Se puede lanzar a mano desde la pestaña Actions → «Actualizar feeds» → «Run workflow».
